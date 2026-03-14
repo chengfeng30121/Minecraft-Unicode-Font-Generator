@@ -1,0 +1,14 @@
+syntax: glob
+
+.DS_Store
+
+*.bak
+*.orig
+*~
+
+*.pyc
+__pycache__
+
+*.ttf
+out*
+*.bin
